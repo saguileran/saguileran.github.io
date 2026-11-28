@@ -14,7 +14,7 @@ layout: default
     {% if page.last_updated %}
       <p class="post-meta last-update">
         <i class="fa-solid fa-clock-rotate-left fa-sm" aria-hidden="true"></i>
-        Last updated:
+        <b>Last updated:</b>
         <time datetime="{{ page.last_updated | date_to_xmlschema }}">{{ page.last_updated | date: '%B %-d, %Y' }}.</time>
       </p>
     {% endif %}

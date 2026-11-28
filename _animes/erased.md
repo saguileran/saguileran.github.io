@@ -1,7 +1,7 @@
 ---
 layout: anime-review
 title: Erased
-original_title: oku dake ga Inai Machi
+original_title: Oku dake ga Inai Machi
 author: Kei Sanbe
 illustrator: Kei Sanbe
 cover: assets/img/animes/erased.png

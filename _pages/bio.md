@@ -5,6 +5,7 @@ title: Bio
 permalink: /bio/
 subtitle: Biography
 description: Detailed biography
+last_updated: 2026-11-20
 nav: false
 nav_order: 7
 

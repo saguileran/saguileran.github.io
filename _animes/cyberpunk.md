@@ -5,7 +5,7 @@ original_title: Saibāpanku Edjirannāzu
 author: Rafal Jaki and Mike Pondsmith
 illustrator:
 cover: assets/img/animes/ciberpunk.jpeg # cyberpunk.png
-categories: cyberpunk
+categories: cyberpunk action
 tags: top-10 top-100
 wikipedia: https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners
 formats: ONA anime web-serie video-game

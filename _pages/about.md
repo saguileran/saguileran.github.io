@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Physicist - Computer Scientist - Problem Solver
+subtitle: Computer Scientist - Physicist - Problem Solver
 
 profile:
   align: right

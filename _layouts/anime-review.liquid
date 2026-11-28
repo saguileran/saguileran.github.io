@@ -30,9 +30,9 @@ layout: default
           {% assign empty_stars = empty_stars | minus: 1 %}
         {% endif %}
         {% for i in (1..full_stars) -%}
-          <i class="fa-solid fa-star fa-sm"></i>
+          <i class="fa-solid fa-star fa-sm rating-star"></i>
         {%- endfor -%}
-        {%- if half_star > 0 %}<i class="fa-solid fa-star-half-stroke fa-sm"></i>{% endif -%}
+        {%- if half_star > 0 %}<i class="fa-solid fa-star-half-stroke fa-sm rating-star"></i>{% endif -%}
         {%- for i in (1..empty_stars) -%}
           <i class="fa-regular fa-star fa-sm"></i>
         {%- endfor -%}
@@ -65,7 +65,7 @@ layout: default
     {% if page.released or page.ended or page.started or page.finished %}
       <p class="post-meta">
         {% if page.started and page.ended %}
-          <b>Manga:</b> &nbsp;
+          <b class="media-label">Manga:</b>
         {%- endif %}
         {% if page.started %}
           <i class="fa-solid fa-play fa-sm" style="color: var(--global-tip-block) !important"></i> <em>{{ page.started }}</em>
@@ -80,7 +80,7 @@ layout: default
           &nbsp;&middot;&nbsp; <b>Volumes:</b>&nbsp; {{ page.volumes }}
           <br>
         {% endif %}
-        <b>Anime:</b> &nbsp;
+        <b class="media-label">Anime:</b>
         {% if page.released %}
           <i class="fa-solid fa-play fa-sm" style="color: var(--global-tip-block) !important"></i> <em>{{ page.released }}</em>
         {% endif %}
@@ -113,7 +113,8 @@ layout: default
       {% endif %}
 
       {% if formats != '' %}
-        <br> <b> Formats: </b> &nbsp;
+        <br>
+        <b> Formats: </b> &nbsp;
         {% for format in page.formats %}
           <a href="{{ format | slugify | prepend: '/animes/format/' | relative_url }}">
             <i class="fa-solid fa-clapperboard fa-sm"></i> {{ format }}
@@ -125,37 +126,48 @@ layout: default
       {% endif %}
 
       {% if tags != '' %}
-        <br> <b> Tags: </b> &nbsp;
+        <br>
+        <b> Tags: </b> &nbsp;
         {% for tag in page.tags %}
-            <a href="{{ tag | slugify | prepend: '/animes/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a> 
-          {% unless forloop.last %} &nbsp;
+          <a href="{{ tag | slugify | prepend: '/animes/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
+          {% unless forloop.last %}
+            &nbsp;
           {% endunless %}
         {% endfor %}
       {% endif %}
-
     </p>
     <hr>
     <p>{{ content }}</p>
   </header>
 
   <article>
+    {% assign status = page.status | downcase | strip %}
+    {% assign statuses = 'abandoned,finished,interested,paused,queued,watching,rewatched,waiting' | split: ',' %}
+    {% if statuses contains status %}
+      {% assign status_class = status %}
+    {% else %}
+      {% assign status_class = 'uncategorized' %}
+    {% endif %}
+
     {% if content == '' %}
       <figure class="empty-review">
         {% if page.cover %}
-          <img class="empty-review-cover" alt="{{ page.title }} cover" src="{{ site.baseurl }}/{{ page.cover }}">
+          <div class="anime-review-cover-wrap">
+            <div class="anime-review-status {{ status_class }}">{{ status_class | upcase }}</div>
+            <img class="empty-review-cover" alt="{{ page.title }} cover" src="{{ site.baseurl }}/{{ page.cover }}">
+          </div>
           <figcaption class="empty-review-caption">
             Poster of <em>{{ page.title }}</em>
           </figcaption>
         {% endif %}
       </figure>
-      {% assign status = page.status | upcase %}
-      <div class="clearfix">
-        <h4>{{ status }}</h4>
-      </div>
     {% else %}
       <figure>
         {% if page.cover %}
-          <img alt="{{ page.title }} cover" src="{{ site.baseurl }}/{{ page.cover }}">
+          <div class="anime-review-cover-wrap">
+            <div class="anime-review-status {{ status_class }}">{{ status_class | upcase }}</div>
+            <img alt="{{ page.title }} cover" src="{{ site.baseurl }}/{{ page.cover }}">
+          </div>
           <figcaption>
             Poster of <em>{{ page.title }}</em>
           </figcaption>
@@ -175,6 +187,15 @@ layout: default
 </div>
 
 <style>
+      .media-label {
+        display: inline-block;
+        width: 3.5em;
+      }
+
+      .post-meta .rating-star {
+        color: var(--global-theme-color);
+      }
+
       .post {
         display: flex;
         gap: 20px;
@@ -192,13 +213,19 @@ layout: default
 
       figure {
         float: none;
-        width: auto;
+        width: fit-content;
         display: block;
         margin-right: auto;
         margin-left: auto;
 
       }
-      figure  > img {
+      .anime-review-cover-wrap {
+        position: relative;
+        width: fit-content;
+        padding-top: 1.5em;
+      }
+
+      .anime-review-cover-wrap > img {
 
            vertical-align: top;
            display: block;
@@ -214,6 +241,33 @@ layout: default
         width: 250px;
         margin: 0 0 0 -7px;
       }
+
+      .anime-review-status {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        box-sizing: border-box;
+        width: 100%;
+        margin: 0;
+        font-family: monospace;
+        font-size: 1.1em;
+        letter-spacing: 0.05em;
+        color: #23212d;
+        text-align: center;
+        text-transform: uppercase;
+        line-height: 1.5;
+      }
+
+      .anime-review-status.abandoned { background-color: #ee5f5b; }
+      .anime-review-status.finished { background-color: #62c462; }
+      .anime-review-status.interested { background-color: #7691db; }
+      .anime-review-status.paused { background-color: #bdac7e; }
+      .anime-review-status.queued { background-color: #9e76b5; }
+      .anime-review-status.watching,
+      .anime-review-status.waiting { background-color: #f89406; }
+      .anime-review-status.rewatched { background-color: #a6517d; }
+      .anime-review-status.uncategorized { background-color: #b0abb3; }
 
       @media screen and (min-width: 600px)  {
 
@@ -233,7 +287,7 @@ layout: default
           .empty-review-cover {
               width: 350px;
               vertical-align: top;
-              padding-right: 40px;
+              padding-right: 0;
               }
 
           figure {

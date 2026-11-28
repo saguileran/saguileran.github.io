@@ -4,6 +4,7 @@ title: Projects
 permalink: /projects/
 description: A growing collection of your cool projects.
 nav: true
+last_updated: 2026-11-20
 nav_order: 3
 display_categories: [research, work, fun]
 horizontal: false

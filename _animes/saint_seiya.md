@@ -17,6 +17,6 @@ finished: 1989-04-01
 episodes: 15, 13, 13, 32, 26, 15, 13, 12, 6(114)
 date: 2011-04-08
 stars: 4.5
-status: Finished
+status: Abandoned
 seasons: 9
 ---

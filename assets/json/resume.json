@@ -37,8 +37,8 @@
       "url": "https://www.ime.usp.br/pos-computacao/",
       "area": "Institue of Mathematics, Stadistics, and Computer Science (IMECC)",
       "studyType": "Magister in Computer Science (M.S.)",
-      "startDate": "2025",
-      "endDate": "2026",
+      "startDate": "2025-02",
+      "endDate": "2027-03",
       "score": "",
       "courses": [
         "Bioacoustics",
@@ -57,8 +57,8 @@
       "url": "https://ciencias.bogota.unal.edu.co/estudiar_en_la_facultad/pregrados/fisica/",
       "area": "Physics Department",
       "studyType": "Bachelor of Science in Physics (B.S.)",
-      "startDate": "2015",
-      "endDate": "2023",
+      "startDate": "2015-08",
+      "endDate": "2022-12",
       "score": "4/5",
       "courses": [
         "Acoustics",
@@ -75,8 +75,8 @@
       "url": "https://electricidadelectronicaytelecomu.blogspot.com/p/instalaciones-electricas-residenciales.html",
       "area": "Center for Electricity, Electronics and Telecommunications",
       "studyType": "Technician",
-      "startDate": "2012",
-      "endDate": "2013",
+      "startDate": "2012-01",
+      "endDate": "2013-12",
       "courses": ["Digital and Power Electronics", "Microcontrollers", "Residential Electricity"],
       "icon": "fa-solid fa-university"
     }
