@@ -1,8 +1,8 @@
 ---
 layout: post
-title:  Heavy accident 🤕 🩼
-date: 2024-10-16 07:59:00-0400
-description: I broke my ankle (fibula) in the second semestr of my masters.
+title: Ankle accident 🤕 🩼
+date: 2025-10-16 07:59:00-0400
+description: I broke my ankle (fibula) in the second semester of my masters.
 tags: formatting images, USP
 categories: sample-posts
 thumbnail:
@@ -51,3 +51,5 @@ swiper-slide {
     <swiper-slide>{% include figure.liquid loading="eager" path="../../assets/img/posts/ankle/EduardoHBP.jpeg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   </swiper-container>
 </div>
+
+Thanks to all the good friends they help me (Carlos, Mariano, Juanse, Daniela, Bruno, ) and the USP.

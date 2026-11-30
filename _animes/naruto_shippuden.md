@@ -5,7 +5,7 @@ original_title:
 author: Masashi Kishimoto
 illustrator: Masashi Kishimoto
 cover: assets/img/animes/naruto_shippuden.png
-categories: shounen adventure ninjas war
+categories: shounen adventure ninja war shinobi
 tags: top-10 top-100
 wikipedia: https://en.wikipedia.org/wiki/Naruto_(TV_series)
 formats: anime manga video-game

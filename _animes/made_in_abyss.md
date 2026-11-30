@@ -5,7 +5,7 @@ original_title: Meido in Abisu
 author: Akihito Tsukushi
 illustrator: Akihito Tsukushi
 cover: assets/img/animes/made_in_abyss.png
-categories: adventure dark-fantasy science-fiction
+categories: adventure dark-fantasy science-fiction seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Made_in_Abyss
 formats: manga anime film video-game

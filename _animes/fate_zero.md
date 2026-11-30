@@ -5,7 +5,7 @@ original_title: Feito/Zero
 author: Gen Urobuchi
 illustrator: Takashi Takeuchi
 cover: assets/img/animes/fate_zero.png
-categories: action dark-fantasy tragedy
+categories: action dark-fantasy tragedy seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Fate/Zero
 formats: light-novel manga anime

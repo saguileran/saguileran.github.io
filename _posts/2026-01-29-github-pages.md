@@ -5,8 +5,11 @@ date: 2026-01-29 18:01:00
 description: A basic tutorial to implement a personal, or for projects, website
 tags: [github, websites]
 categories: learning
+featured: true
 thumbnail: ../../assets/img/posts/github_pages/github_pages_website.png
 ---
+
+**IN PROCESS**
 
 Nowdays, it seems that any person without a public link (social media, websites, google accountm, etc) seems to not excists.
 

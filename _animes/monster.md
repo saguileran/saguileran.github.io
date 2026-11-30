@@ -5,7 +5,7 @@ original_title:
 author: Naoki Urasawa
 illustrator: Naoki Urasawa
 cover: assets/img/animes/monster.png
-categories: crime mystery psychological thriller
+categories: crime mystery psychological thriller seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Monster_(manga)
 formats: manga anime novel

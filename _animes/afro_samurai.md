@@ -5,7 +5,7 @@ original_title: ΛFΓO SΛMUΓΛI
 author: Takashi Okazaki
 illustrator: Takashi Okazaki
 cover: assets/img/animes/afro_samurai.png
-categories: action period-piece post-apocalyptic samurai
+categories: action period-piece post-apocalyptic samurai seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Afro_Samurai
 formats: manga anime film

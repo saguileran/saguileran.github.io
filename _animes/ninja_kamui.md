@@ -5,7 +5,7 @@ original_title:
 author: Shigeru Murakoshi
 illustrator:
 cover: assets/img/animes/ninja_kamui.jpg
-categories: action science-fiction
+categories: action science-fiction ninja
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Ninja_Kamui
 formats: anime

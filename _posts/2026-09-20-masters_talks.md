@@ -1,11 +1,11 @@
 ---
 layout: post
-title: Master's project talks
+title: Master's thesis presentations
 date: 2026-09-20 21:01:00
-description: Talks I gave during my master's research.
+description: Presentations given during my master's degree.
 tags: research
 categories: [research, usp, master]
-thumbnail: 
+thumbnail: ../../../assets/img/photos/masters/master_presentation.png
 featured: true
 giscus_comments: true
 toc:

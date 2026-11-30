@@ -5,7 +5,7 @@ original_title: Ninja to Gokudō
 author: Shinsuke Kondō
 illustrator: Shinsuke Kondō
 cover: assets/img/animes/ninja_vs_gokudo.png
-categories: action comedy
+categories: action comedy ninja
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Ninja_vs._Gokudo
 formats: manga anime

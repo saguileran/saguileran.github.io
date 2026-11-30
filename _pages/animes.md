@@ -5,7 +5,7 @@ permalink: /animes/
 nav: false
 collection: animes
 description: Animes that I am watching, have watched, or will watch.
-last_updated: 2026-11-25
+last_updated: 2026-11-30
 stars: false
 statuses: true
 order: status

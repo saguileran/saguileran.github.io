@@ -10,7 +10,7 @@ tags: top-10 top-100
 wikipedia: https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure
 formats: manga anime film video-game
 started: 1987-01-01
-ended: presnet
+ended: present
 volumes: 138
 released: 1987-01-01
 finished: present

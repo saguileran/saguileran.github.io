@@ -5,7 +5,7 @@ original_title: Kaubōi Bibappu
 author: Hajime Yatate
 illustrator:
 cover: assets/img/animes/cowboy_bebop.png
-categories: neo-noir space Western
+categories: neo-noir space western seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Cowboy_Bebop
 formats: manga anime film live-action soundtrack

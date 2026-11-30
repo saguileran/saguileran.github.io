@@ -4,8 +4,8 @@ title: Under Ninja
 original_title: Andā Ninja
 author: Kengo Hanazawa
 illustrator: Kengo Hanazawa
-cover: assets/img/animes/under_ninja.png
-categories: action comedy
+cover: assets/img/animes/under_ninja.jpg
+categories: action comedy seinen ninja
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Under_Ninja
 formats: manga anime live-action

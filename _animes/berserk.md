@@ -5,7 +5,7 @@ original_title:
 author: Kentaro Miura (vol. 1–41), Kouji Mori (vol. 42–)
 illustrator:
 cover: assets/img/animes/berserk.png
-categories: dark-fantasy epic fantasy sword sorcery
+categories: dark-fantasy epic fantasy sword sorcery seinen
 tags: top-10 top-100
 wikipedia: https://en.wikipedia.org/wiki/Berserk_(manga)
 formats: manga anime film

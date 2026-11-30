@@ -15,8 +15,8 @@ volumes: 10
 released: 2007-0-01
 finished: 2007-09-30
 episodes: 27
-date: 2019-09-02
+date: 2026-11-30
 stars: 4
-status: Abandoned
+status: Watching
 seasons: 1
 ---

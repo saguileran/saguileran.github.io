@@ -5,7 +5,7 @@ original_title:
 author: Jukki Hanada
 illustrator:
 cover: assets/img/animes/steins_gate.png
-categories: psychological thriller science-fiction comedy time-travel
+categories: psychological thriller science-fiction comedy time-travel seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Steins;Gate_(TV_series)
 formats: visual-novel anime ONA

@@ -5,7 +5,7 @@ original_title: Oku dake ga Inai Machi
 author: Kei Sanbe
 illustrator: Kei Sanbe
 cover: assets/img/animes/erased.png
-categories: mystery science-fiction thriller
+categories: mystery science-fiction thriller seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Erased_(manga)
 formats: manga anime light-novel live-action tv-drama

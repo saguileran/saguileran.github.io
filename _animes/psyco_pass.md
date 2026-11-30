@@ -5,7 +5,7 @@ original_title: Saiko Pasu
 author: Naoyoshi Shiotani, Katsuyuki Motohiro
 illustrator:
 cover: assets/img/animes/psycho_pass.png
-categories: crime cyberpunk psychological thriller
+categories: crime cyberpunk psychological thriller seinen
 tags: top-100
 wikipedia: https://en.wikipedia.org/wiki/Psycho-Pass
 formats: manga anime light-novel film
