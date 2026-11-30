@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "A detailed description of my profile with all my experience, education, and hobbies.",
+          description: "A detailed description of my profile with all my experience, education, and interests.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -65,15 +65,26 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/animes/";
               },
-            },{id: "post-master-39-s-project-talks",
+            },{id: "post-birds-birds-and-more-birds",
         
-          title: "Master&#39;s project talks",
+          title: "Birds, birds, and more birds",
         
-        description: "Talks I gave during my master&#39;s research.",
+        description: "Birds and graffiti around the world.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2026/talks/";
+            window.location.href = "/blog/2026/birds_in_everywhere/";
+          
+        },
+      },{id: "post-master-39-s-thesis-presentations",
+        
+          title: "Master&#39;s thesis presentations",
+        
+        description: "Presentations given during my master&#39;s degree.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/masters_talks/";
           
         },
       },{id: "post-building-websites-using-github-pages",
@@ -96,17 +107,6 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2025/free-software-development/";
-          
-        },
-      },{id: "post-birds-birds-and-more-birds",
-        
-          title: "Birds, birds, and more birds",
-        
-        description: "Birds and graffiti",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/birds_in_everywhere/";
           
         },
       },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
@@ -433,11 +433,6 @@ ninja.data = [{
           description: "",
           section: "Animes",handler: () => {
               window.location.href = "/animes/soul_eater/";
-            },},{id: "animes-tengen-toppa-gurren-lagann",
-          title: 'Tengen Toppa Gurren Lagann',
-          description: "",
-          section: "Animes",handler: () => {
-              window.location.href = "/animes/tengen_toppa/";
             },},{id: "animes-afro-samurai",
           title: 'Afro Samurai',
           description: "",
@@ -513,6 +508,11 @@ ninja.data = [{
           description: "",
           section: "Animes",handler: () => {
               window.location.href = "/animes/akudama_drive/";
+            },},{id: "animes-juni-taisen-zodiac-war",
+          title: 'Juni Taisen: Zodiac War',
+          description: "",
+          section: "Animes",handler: () => {
+              window.location.href = "/animes/juni_taisen/";
             },},{id: "animes-mushoku-tensei-jobless-reincarnation",
           title: 'Mushoku Tensei: Jobless Reincarnation',
           description: "",
@@ -908,6 +908,11 @@ ninja.data = [{
           description: "",
           section: "Animes",handler: () => {
               window.location.href = "/animes/tempal_tem_no_chikara/";
+            },},{id: "animes-tengen-toppa-gurren-lagann",
+          title: 'Tengen Toppa Gurren Lagann',
+          description: "",
+          section: "Animes",handler: () => {
+              window.location.href = "/animes/tengen_toppa/";
             },},{id: "books-el-mundo-y-sus-demonios",
           title: 'El mundo y sus demonios',
           description: "",
@@ -1043,11 +1048,26 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_6/";
-            },},{id: "news-heavy-accident",
-          title: 'Heavy accident 🤕 🩼',
-          description: "I broke my ankle (fibula) in the second semestr of my masters.",
+            },},{id: "news-ankle-accident",
+          title: 'Ankle accident 🤕 🩼',
+          description: "I broke my ankle (fibula) in the second semester of my masters.",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_8/";
+            },},{id: "news-mother-39-s-heavy-accident",
+          title: 'Mother&amp;#39;s heavy accident 🤕 🩼🩼',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_10/";
+            },},{id: "news-qualified",
+          title: 'Qualified!! 🎉🥳🥂',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_11/";
+            },},{id: "news-goodbye-lolita",
+          title: 'Goodbye Lolita 🐶 😢 🐕',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_9/";
             },},{id: "projects-birdsongs",
           title: 'Birdsongs',
           description: "Bachelor&#39;s tesis dissertation. Design, development, and evaluation of a computational-physical model for generating synthetic birdsongs from recorded samples using the motor gestures for birdsongs model created by Gabriel Mindlin at LSD of UBA.",
